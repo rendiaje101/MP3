@@ -13,7 +13,7 @@ from telebot import types
 from yt_dlp import YoutubeDL
 
 
-BOT_TOKEN = ""
+BOT_TOKEN = "8609165845:AAGSOPjnAmHhMrOH7OVVdvB8Fr-r1Yk7BEU"
 
 logging.basicConfig(
     level=logging.INFO,
